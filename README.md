@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/ashusingh7202/LeetCode-DSA-Practice-Problems/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/ashusingh7202/LeetCode-DSA-Practice-Problems/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ashusingh7202/LeetCode-DSA-Practice-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [2235-add-two-integers](https://github.com/ashusingh7202/LeetCode-DSA-Practice-Problems/tree/master/2235-add-two-integers) |
 ## Two Pointers
 |  |
 | ------- |
